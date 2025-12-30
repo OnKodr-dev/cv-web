@@ -11,6 +11,12 @@
             <header class="header">
                 <h1 class="name">Ondřej Kodr</h1>
                 <p class="title">Junior Frontend Developer</p>
+                <p class="subtitle">
+                    Zaměřuju se na React a moderní frontend. Stavím přehledná UI, pracuju s REST API a Git/GitHub. Hledám junior pozici nebo stáž.
+                </p>
+                <p class="looking">
+                    Hledám junior pozici / stáž ve frontendu (React). Praha + možnost hybrid/remote.
+                </p>
                 <nav class="nav">
                     <a href="#about">O mě</a>
                     <a href="#skills">Dovednosti</a>
@@ -21,16 +27,19 @@
                 <ul class="contact">
                     <li>kodr.ondrej@seznam.cz</li>
                     <li>+420 605 289 261</li>
-                    <li>Praha, CZ</li>
+                    <li>Praha, CZ (on-site / hybrid / remote)</li>
                 </ul>
 
             </header>
             <main class="grid">
                 <section class="card" id="about">
                     <h2>O mě</h2>
-                    <p>
-                        Jsem studentem UU a snažím se najít cestu ve světě IT.
-                    </p>
+                    <ul>
+                        <li>Studuju software development a zaměřuju se na frontend (React, JavaScript).</li>
+                        <li>Umím rozdělit UI do komponent, řešit stav aplikace a napojit data z REST API.</li>
+                        <li>Chci se dál zlepšovat v čistém kódu, UX a testování.</li>
+                        <li>Pravidelně pracuju s Gitem a snažím se psát čitelný, udržovatelný kód.</li>
+                    </ul>
                 </section>
                 <section class="card" id="skills">
                     <h2>Dovednosti</h2>
@@ -41,7 +50,7 @@
                         <ul class="chips">
                             <li>HTML</li>
                             <li>CSS</li>
-                            <li>JavaScript</li>
+                            <li>JavaScript (ES6+)</li>
                             <li>React</li>
                         </ul>
                         </div>
@@ -59,58 +68,68 @@
                         <div class="skills-group">
                         <h3>Other</h3>
                         <ul class="chips">
-                            <li>Základy REST API</li>
-                            <li>Základy Node.js / Express</li>
-                            <li>Základy Tailwind</li>
+                            <li>REST API (základy)</li>
+                            <li>Node.js / Express (základy)</li>
+                            <li>Tailwind (základy)</li>
                         </ul>
                         </div>
                     </div>
                     </section>
 
-                <section class="card full" id="projects">
-                    <h2>Projekty / Praxe</h2>
-                    <article class="item">
-                        <div class="item-head">
-                            <h3>Nákupní seznam</h3>
-                            <span>2025</span>
-                        </div>
-                        <p>Vytvoření nákupního seznamu v rámci školního projektu.</p>
-                        <ul>
-                            <li>Kompletní vedení</li>
-                            <li>React, Vite, Express, JS</li>
-                        </ul>
-                    </article>
-                    <article class="item">
-                        <div class="item-head">
-                            <h3>IOT</h3>
-                            <span>2025</span>
-                        </div>
-                        <p>Vytvoření nákupního seznamu v rámci školního projektu.</p>
-                        <ul>
-                            <li>Kompletní vedení</li>
-                            <li>React, Vite, Express, JS</li>
-                        </ul>
-                    </article>
-                </section>
+                    <section class="card full" id="projects">
+                        <h2>Projekty / Praxe</h2>
+                      
+                        <article class="item">
+                          <div class="item-head">
+                            <h3>Nákupní seznam (školní projekt)</h3>
+                            <span class="meta">2025</span>
+                          </div>
+                          <p>Webová aplikace pro správu nákupních seznamů a položek.</p>
+                          <ul>
+                            <li>CRUD seznamů a položek, rozdělení na aktivní/koupené</li>
+                            <li>Komponentový návrh UI, práce se stavem aplikace</li>
+                            <li>React, JavaScript, Vite, Git/GitHub</li>
+                          </ul>
+                        </article>
+                      
+                        <article class="item">
+                          <div class="item-head">
+                            <h3>Smart Flower Pot (IoT projekt)</h3>
+                            <span class="meta">2025</span>
+                          </div>
+                          <p>Monitoring rostliny pomocí senzorů (vlhkost půdy, teplota, světlo) a sběr dat.</p>
+                          <ul>
+                            <li>ESP32 + senzory, Raspberry Pi jako gateway/server</li>
+                            <li>Zpracování a ukládání naměřených hodnot</li>
+                            <li>Základy komunikace zařízení a práce s daty</li>
+                          </ul>
+                        </article>
+                      </section>
+                      
                 <section class="card">
                     <h2>Vzdělání</h2>
                     <article class="item">
                         <div class="item-head">
                             <h3>Unicorn University</h3>
-                            <span class="meta">2024-?</span>
+                            <span class="meta">2024 - současnost</span>
                         </div>
-                        <p>Softwarový vývoj</p>
+                        <p>Software Development</p>
                     </article>
                 </section>
                 <section class="card">
                     <h2>Jazyky</h2>
                     <ul>
                     <li>Čeština – rodilý mluvčí</li>
-                    <li>Angličtina – B2</li>
+                    <li>Angličtina (B2)</li>
                     </ul>
                 </section>
             </main>
-            <footer class="footer">© 2025 Ondřej Kodr</footer>
+            <footer class="footer">© <span id="year"></span> Ondřej Kodr</footer>
         </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+      
     </body>
 </html>
